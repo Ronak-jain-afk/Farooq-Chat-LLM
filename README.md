@@ -1,4 +1,5 @@
 # TinyGPT — Local Chat Language Model
+**This backfired on me cause i had a really small chat(~9k tokens only), ik thats way too small for a LLM, so in a way i failed, not because the code doesn't work, but cause i haven't got enough required data... if anyone has a large(500k-1M tokens) Chat, feel free to use this model to train on your chat**
 
 A 5–20M parameter GPT trained on your own WhatsApp conversations.
 Runs on a single RTX 4050 (6 GB VRAM). No cloud. No HuggingFace.
