@@ -1,0 +1,39 @@
+# Data files
+data/chat.txt
+data/chat_clean.txt
+data/chat_clean_preview.txt
+data/train.txt
+data/val.txt
+data/sft_train.npy
+
+# Checkpoints
+checkpoints/
+*.pt
+
+# Tokenizer
+tokenizer/spm.model
+tokenizer/spm.vocab
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
